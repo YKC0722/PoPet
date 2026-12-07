@@ -1,0 +1,16 @@
+{
+  "name": "PoPet",
+  "short_name": "PoPet",
+  "display": "standalone",
+  "start_url": "./",
+  "theme_color": "#8fc7ff",
+  "background_color": "#151a39",
+  "icons": [
+    {
+      "src": "assets/icons/001.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

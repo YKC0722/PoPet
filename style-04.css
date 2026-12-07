@@ -1,0 +1,7 @@
+
+.world-identity .world-stats{max-width:330px;gap:10px; padding:0 12px!important}
+.world-stats .pet-stat{flex:1;min-width:0;background:none!important;border:0!important;box-shadow:none!important}
+.pet-stat-label{display:flex;justify-content:space-between;align-items:center;gap:3px;margin-bottom:4px;font-size:12px;font-weight:800;color:#fff7e5;text-shadow:1px 1px 0 #17233e,-1px 0 #17233e,0 -1px #17233e;font-variant-numeric:tabular-nums;white-space:nowrap}
+.world-stats .pet-bar{height:12px;border:2px solid #ead9b4;border-radius:0!important;background:#202940;box-shadow:2px 2px 0 #111b30;overflow:hidden;image-rendering:pixelated}
+.world-stats .pet-bar i{border-radius:0!important;background-image:repeating-linear-gradient(90deg,transparent 0 6px,#17233e55 6px 8px),linear-gradient(180deg,#ffffff55 0 2px,transparent 2px 6px,#0003 6px 100%);transition:width .2s steps(8,end)}
+@media(max-width:360px){.pet-stat-label{font-size:11px}.world-identity .world-stats{gap:7px}}

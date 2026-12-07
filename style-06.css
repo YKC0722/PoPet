@@ -1,0 +1,11 @@
+
+html{background:#6654a2!important;margin:0!important;padding:0!important;min-height:100%;color-scheme:dark;overscroll-behavior:none}
+body{margin:0!important;padding:0!important;min-height:100vh;min-height:100dvh;background:#6654a2!important;overscroll-behavior:none}
+#root{margin:0!important;padding:0!important;min-height:100vh;min-height:100dvh;background:#6654a2!important}
+.game-shell{height:100vh!important;height:100dvh!important;min-height:0!important;margin:0 auto!important;padding:0!important}
+.game-shell>.world{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;overflow:hidden}
+.world-art,.world-art canvas{inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+.world-top{padding-top:calc(8px + env(safe-area-inset-top,0px))!important}
+.onboard{margin:0!important;min-height:100vh;min-height:100dvh;padding-top:calc(24px + env(safe-area-inset-top,0px))!important}
+#popet-splash{inset:0!important;background:#6654a2!important}#popet-splash img{object-fit:cover!important;object-position:center!important}
+@supports (-webkit-touch-callout:none){html,body{width:100%;-webkit-text-size-adjust:100%}.game-shell{height:100vh!important;height:100dvh!important}}

@@ -1,0 +1,8 @@
+
+html{background:#080e2b!important}body,#root{background-color:#080e2b!important}
+.game-shell{background:#080e2b url("assets/backgrounds/001.webp") center top / cover no-repeat!important;}
+.game-shell>.world,.game-shell .world-art,.game-shell .world-art canvas{background:transparent!important;}
+.game-shell .world-art{inset:0!important;}
+.game-shell>.world{top:0!important;}
+.game-shell .world:after{background:linear-gradient(#080e2b35,transparent 24%,transparent 80%,#080e2b35)!important;}
+@media(max-width:660px){html:has(.game-shell),body:has(.game-shell),#root:has(.game-shell){background:#080e2b url("assets/backgrounds/001.webp") center top / cover no-repeat!important;}}

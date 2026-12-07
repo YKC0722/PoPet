@@ -1,0 +1,12 @@
+
+.game-shell>.world{position:absolute!important;inset:0!important;height:100%!important;max-height:none!important;width:100%!important}
+.game-shell>.world-nav{position:absolute!important;left:0!important;right:0!important;bottom:0!important;transform:none!important;width:100%!important;background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:5px 8px calc(8px + env(safe-area-inset-bottom))!important;z-index:9}
+.world-nav .selected,.world-nav .object{background:transparent!important;box-shadow:none!important;border:0!important}
+.world-identity>small{font-size:14px!important;font-weight:750;color:#fff4d6!important;letter-spacing:.5px}
+.world-identity h1{margin:4px 0 10px!important;font-size:25px!important}
+.world-identity .world-stats{display:flex!important;background:none!important;border:0!important;box-shadow:none!important;gap:8px;padding:0 8px!important;max-width:270px;margin:auto}
+.world-stats .pet-bar{flex:1;min-width:0;height:9px;border-radius:20px;overflow:hidden;background:#18254090;box-shadow:0 1px 3px #1118}
+.pet-bar i{display:block;height:100%;border-radius:inherit;transition:width .2s ease}
+.care-dock{bottom:calc(70px + env(safe-area-inset-bottom))!important;background:none!important;box-shadow:none!important;border:0!important}
+.world-message:has(>strong):has(>small){bottom:calc(74px + env(safe-area-inset-bottom))!important}
+.world-message:not(:has(>strong)){bottom:calc(145px + env(safe-area-inset-bottom))!important}

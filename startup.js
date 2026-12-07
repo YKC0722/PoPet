@@ -1,0 +1,1 @@
+(()=>{const splash=document.getElementById('popet-splash'),img=splash.querySelector('img');const start=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{splash.hidden=true;splash.remove()},2000)));if(img.complete)start();else{img.addEventListener('load',start,{once:true});img.addEventListener('error',start,{once:true})}})();
